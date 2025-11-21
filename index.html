@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E&M Marketing</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #eaeaea;
+      background: #0f0f0f;
+      overflow-x: hidden;
+    }
+
+    header {
+      width: 100%;
+      padding: 25px 40px;
+      font-size: 34px;
+      font-weight: 900;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background: rgba(15,15,15,0.85);
+      color: #3fa9f5;
+    }
+
+    .hero {
+      padding: 180px 40px 120px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 60px;
+      max-width: 900px;
+      margin: auto;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .hero p {
+      font-size: 22px;
+      opacity: 0.9;
+      max-width: 700px;
+      margin: 20px auto 40px;
+      color: #cccccc;
+    }
+
+    .stats-box {
+      background: #1a1a1a;
+      border-radius: 16px;
+      margin: 80px auto;
+      padding: 40px;
+      width: 80%;
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      border: 1px solid #2f2f2f;
+    }
+
+    .stat h2 {
+      font-size: 50px;
+      color: #3fa9f5;
+    }
+
+    .stat p {
+      font-size: 20px;
+      opacity: 0.85;
+      text-align: center;
+      color: #d0d0d0;
+    }
+
+    .services-wrapper {
+      display: flex;
+      justify-content: center;
+      gap: 100px;
+      padding: 100px 40px;
+    }
+
+    .service-block {
+      max-width: 380px;
+    }
+
+    .service-block h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #3fa9f5;
+    }
+
+    .service-block p {
+      font-size: 20px;
+      margin: 6px 0;
+      color: #d0d0d0;
+    }
+
+    .cta {
+      text-align: center;
+      padding: 100px 40px;
+    }
+
+    .cta h2 {
+      font-size: 34px;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    .cta p {
+      font-size: 20px;
+      max-width: 800px;
+      margin: 0 auto 40px;
+      color: #cccccc;
+    }
+
+    .cta button {
+      background: #3fa9f5;
+      color: #000;
+      border: none;
+      padding: 18px 45px;
+      font-size: 24px;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: 0.2s;
+    }
+
+    .cta button:hover {
+      transform: scale(1.05);
+      background: #66bbff;
+    }
+
+    .instagram-icon {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 50px;
+      height: 50px;
+      cursor: pointer;
+    }
+
+    .instagram-icon img {
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+
+<header>E&M Marketing</header>
+
+<section class="hero">
+  <h1>We Build Systems That Grow Your Business Every Single Month.</h1>
+  <p>Specialized in Epoxy Businesses & Clothing Brands — bringing predictable customers and profitable scaling.</p>
+</section>
+
+<section class="stats-box">
+  <div class="stat">
+    <h2>10+</h2>
+    <p>Active Businesses Managed</p>
+  </div>
+  <div class="stat">
+    <h2>3x+</h2>
+    <p>Average ROAS</p>
+  </div>
+  <div class="stat">
+    <h2>$200K+</h2>
+    <p>Revenue Generated For Clients</p>
+  </div>
+</section>
+
+<section class="services-wrapper">
+  <div class="service-block">
+    <h2>Clothing Brand Services</h2>
+    <p>- Meta Ads Management</p>
+    <p>- Ad Creative Production</p>
+    <p>- Scaling Strategy</p>
+    <p>- Weekly Reporting</p>
+    <p>- ROAS Optimization</p>
+  </div>
+
+  <div class="service-block">
+    <h2>Epoxy Services</h2>
+    <p>- Meta Ads Lead Generation</p>
+    <p>- Lead Qualification</p>
+    <p>- Ad Creative Editing</p>
+    <p>- Predictable Client Booking System</p>
+    <p>- Weekly Optimization</p>
+  </div>
+</section>
+
+<section class="cta" id="calendly">
+  <h2>Real & Consistent Growth</h2>
+  <p>Unlock the fully potential of your business by working with us. We provide every tools and expertise to help you succeed.</p>
+  <button onclick="document.getElementById('calendly').scrollIntoView({behavior:'smooth'})">Book a Call</button>
+  <div class="calendly-inline-widget" data-url="https://calendly.com/ethan-pellerin-business/marketing-consultation" style="min-width:320px;height:700px;margin-top:40px;"></div>
+</section>
+
+<a href="https://www.instagram.com/ethan__marketing/" target="_blank" class="instagram-icon">
+  <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+</a>
+
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+</body>
+</html>
